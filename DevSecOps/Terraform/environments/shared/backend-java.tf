@@ -164,8 +164,8 @@ resource "aws_iam_role" "e2e_tester" {
       Action    = "sts:AssumeRoleWithWebIdentity"
       Condition = {
         StringEquals = { "token.actions.githubusercontent.com:aud" = "sts.amazonaws.com" }
-        # GitHub's immutable OIDC subject (owner@id/repo@id): RosettaWorks repos issue tokens in this form.
-        StringLike = { "token.actions.githubusercontent.com:sub" = "repo:RosettaWorks@363134384/Cloudling@1014000514:*" }
+        # GitHub's immutable OIDC subject (owner@id/repo@id). The owner name is a wildcard so a GitHub organization rename (RosettaWorks to RosettaHQ, 2026-12-14) cannot break it; the owner and repository IDs never change.
+        StringLike = { "token.actions.githubusercontent.com:sub" = "repo:*@363134384/Cloudling@1014000514:*" }
       }
     }]
   })

@@ -40,7 +40,7 @@ export class ContactUsComponent implements OnInit {
     {
       question: 'Who runs Cloudling?',
       answer:
-        'Cloudling is built by RosettaWorks, founded by Mohamed Sorour, a senior DevOps engineer in Cairo, Egypt. It was first built as RosettaCloud, an AWS AIdeas 2025 top-50 finalist.',
+        'Cloudling is built by RosettaLogic, founded by Mohamed Sorour, a senior DevOps engineer in Cairo, Egypt. It was first built as RosettaCloud, an AWS AIdeas 2025 top-50 finalist.',
     },
   ];
 

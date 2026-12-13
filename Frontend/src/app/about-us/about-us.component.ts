@@ -102,7 +102,7 @@ export class AboutUsComponent implements OnInit {
       year: '2026',
       title: 'Renamed Cloudling',
       description:
-        'RosettaCloud became Cloudling, built by RosettaWorks.',
+        'RosettaCloud became Cloudling, built by RosettaLogic.',
       icon: 'bi-cloud-fill',
     },
   ];

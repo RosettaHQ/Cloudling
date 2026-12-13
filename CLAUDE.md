@@ -5,7 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Read this first
 
 - **The product is Cloudling** (since 2026-12-01; formerly RosettaCloud, then RosettaLearn): repo
-  github.com/RosettaWorks/Cloudling, cloned at ~/RosettaWorks/Cloudling. AWS names keep `rosettacloud`.
+  github.com/RosettaHQ/Cloudling, cloned at ~/RosettaWorks/Cloudling. AWS names keep `rosettacloud`.
 - **This repo migrated off a Python FastAPI monolith to Spring Boot microservices.** If you see
   "FastAPI", "`Backend/app/`", "EKS Auto Mode", "Karpenter", or `rosettacloud-backend` in old
   docs, diagrams, or your own memory of this project — that's **historical**, not current.
@@ -265,7 +265,7 @@ Unchanged by the migration:
 | `interactive-labs-build.yml` | push `DevSecOps/interactive-labs/**` | Build/push the lab-pod image to ECR |
 
 All use **GitHub OIDC** (no static AWS credentials). Account `339712964409`, region `us-east-1`,
-ECR repos `rosettacloud-*`, GitHub repo `RosettaWorks/Cloudling`.
+ECR repos `rosettacloud-*`, GitHub repo `RosettaHQ/Cloudling`.
 
 ## Frontend Configuration
 

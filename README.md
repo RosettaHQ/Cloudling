@@ -30,9 +30,9 @@ Cloudling is a production-grade, cloud-native learning platform that gives every
 - **Still live in AWS** (us-east-1): the AgentCore runtime `rosettacloud_education_agent` (last
   deployed 2026-07-02, so it still introduces itself as RosettaCloud) and the Lambdas `agent_tools`
   and `document_indexer`.
-- **Operator:** RosettaWorks, as the Terms of Service and the privacy policy say.
-- **Repository:** github.com/RosettaWorks/Cloudling. Its AWS roles trust GitHub's immutable OIDC
-  subject `repo:RosettaWorks@363134384/Cloudling@1014000514:*`.
+- **Operator:** RosettaLogic, as the Terms of Service and the privacy policy say.
+- **Repository:** github.com/RosettaHQ/Cloudling. Its AWS roles trust GitHub's immutable OIDC
+  subject `repo:*@363134384/Cloudling@1014000514:*`.
 
 ## Table of Contents
 
@@ -334,7 +334,7 @@ Each working directory has its own **`AGENTS.md`** with build/test commands and 
 **Prerequisites:** Node ≥ 24.15 (nvm), JDK 25 (Corretto), an AWS account with Bedrock (Nova/Titan) enabled, and AWS CLI v2. (Docker/k3s image builds happen in CI.)
 
 ```bash
-git clone https://github.com/RosettaWorks/Cloudling.git
+git clone https://github.com/RosettaHQ/Cloudling.git
 cd Cloudling
 ```
 
